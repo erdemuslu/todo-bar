@@ -1,0 +1,11 @@
+"Task not found in the file; it may have been changed externally." = "Görev dosyada bulunamadı; dosya dışarıdan değişmiş olabilir.";
+"Multiple tasks share the same text." = "aynı metinli birden fazla görev var";
+"This task is read-only (in progress or unknown)." = "Bu görev salt okunur (devam ediyor veya bilinmiyor).";
+"Task text cannot be empty." = "Görev metni boş olamaz.";
+"Category name cannot be empty." = "Kategori adı boş olamaz.";
+"Choose a category to add the task." = "Görev eklemek için bir kategori seç.";
+"The file was not found. It may have been moved or deleted." = "Dosya bulunamadı. Taşınmış veya silinmiş olabilir.";
+"The file is not valid UTF-8." = "Dosya UTF-8 olarak okunamadı.";
+"The file could not be read: %@" = "Dosya okunamadı: %@";
+"The file could not be written: %@" = "Dosyaya yazılamadı: %@";
+"The folder could not be read: %@" = "Klasör okunamadı: %@";

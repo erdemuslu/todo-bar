@@ -1,0 +1,36 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build universal app
+        env:
+          VERSION: ${{ github.ref_name }}
+          BUILD_NUMBER: ${{ github.run_number }}
+        run: |
+          export VERSION="${VERSION#v}"
+          bash Scripts/build-app.sh
+
+      - name: Package
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          ditto -c -k --sequesterRsrc --keepParent dist/TodoBar.app "TodoBar-${VERSION}.zip"
+          shasum -a 256 "TodoBar-${VERSION}.zip" > "TodoBar-${VERSION}.zip.sha256"
+
+      - name: Upload release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            TodoBar-*.zip
+            TodoBar-*.zip.sha256
+          generate_release_notes: true

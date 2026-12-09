@@ -1,0 +1,8 @@
+.build/
+.build-arch-*/
+experiments/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+dist/
+.DS_Store

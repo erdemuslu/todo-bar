@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in TodoBar does not behave as expected.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please do not attach real task lists; use a
+        minimal sample file instead.
+  - type: input
+    id: version
+    attributes:
+      label: TodoBar version
+      placeholder: "0.1.0 (or the release tag)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "14.6 / 15.1 / …"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Select a folder containing …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Additional context
+      description: Screenshots, the file's frontmatter, or console output if relevant.
